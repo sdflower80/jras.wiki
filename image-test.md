@@ -4,10 +4,16 @@
 
 ![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-29%20%EC%98%A4%ED%9B%84%205.09.22.png)
 
-이클립스는 워크스페이스 디렉토리를 요구하므로 개발하기 위한 적당한 디렉토리를 만들어 워크스페이스로 잡는다.
+이클립스는 워크스페이스 디렉토리를 요구하므로, 우선 개발하기 위한 적당한 디렉토리를 만들어 워크스페이스로 잡는다.
 여기서는 jras-study-workspace 라고 디렉토리를 생성하였다.
 
 ![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-29%20%EC%98%A4%ED%9B%84%205.24.38.png)
 
 
-다운로드 받은 이클립스를 압축을 해제하여 실행해준다.
+다운로드 받은 이클립스를 압축을 해제하여 실행해주면 아래처럼 워크스페이스를 지정하게 된다.
+앞에서 설정한 경로로 셋팅해주고 실행한다.
+
+https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-29%20%EC%98%A4%ED%9B%84%205.29.58.png
+
+
+
