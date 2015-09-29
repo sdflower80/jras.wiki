@@ -118,3 +118,13 @@ Finish 를 클릭하여 임포트를 완료한다.
 ![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-30%20%EC%98%A4%EC%A0%84%201.22.27.png)
 
 ***
+
+프로젝트 임포트가 완료되면 이클립스 좌측 상단에 프로젝트가 보인다.
+
+![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-30%20%EC%98%A4%EC%A0%84%201.34.40.png)
+
+이렇게 Git 에서 클론한 파일 혹은 디렉토리를 이클립스에서 개발 형태로 사용하려면 바로 파일을 접근해서 사용할 수 없고 임포틑 해줘야 한다.
+지금 임포트된 디렉토리는 Git 레파지토리 전체를 임포트 하였는데, 이 자체는 공동의 저장소로 사용중이기 때문에 개발 형태로 사용할 수는 없다.
+단만 전체 디렉토리의 내용을 이클립스 영역으로 가져옴으로서 이클립스가 인덱싱을 하게 하여 빠른 검색을 할 수 있게 하는 장점이 있다.
+
+이번에는 이정도에서 마무리하고 다음에는 프로젝트를 만들고 프로젝트 특성을 설정하여 Git 을 통해서 Commit 하고 Push 까지 하는 부분을 설명하도록 하겠다.
