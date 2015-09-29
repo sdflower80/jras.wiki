@@ -56,7 +56,7 @@
 아래 그림처럼 창이 하나 되면 아까 복사해두었던 레파토리 클론 Url 을 입력하고, 하단에 계정과 암호를 입력해준다.
 Url 을 붙여넣으면 그 아래 Host 와 Repository path, Protocal 이 자동으로 채워진다.
 
-https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-29%20%EC%98%A4%ED%9B%84%2010.48.56.png
+![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-29%20%EC%98%A4%ED%9B%84%2010.48.56.png)
 
 
 
