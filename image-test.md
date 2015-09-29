@@ -96,7 +96,12 @@ Url 을 붙여넣으면 그 아래 Host 와 Repository path, Protocal 이 자동
 ![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-30%20%EC%98%A4%EC%A0%84%201.09.37.png)
 
 
-다음 화면에서 'import as general project' 를 선택하고 다음을 클릭한다.
+다음 화면에서 'import as general project' 를 선택하고 'Next' 를 클릭한다.
 
 ![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-30%20%EC%98%A4%EC%A0%84%201.14.08.png)
+
+
+Finish 를 클릭하여 임포트를 완료한다.
+
+![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-30%20%EC%98%A4%EC%A0%84%201.22.27.png)
 
