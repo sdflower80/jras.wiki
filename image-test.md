@@ -80,12 +80,12 @@
 
 다음 화면에서는 Github 서버 레파지토리에서 내려받을 로컬의 위치를 설정하는 내용이 나온다. 
 
+이때 기본 경로를 잘 살펴보면 이클립스에서 사용하는 워크스페이스 경로가 아닌걸 알 수 있다. 물론 워크스페이스가 아니어도 이클립스가 작동하는데 문제는 없지만, 디렉토리를 직접 찾아갈때 혼란이 있을 수 있으므로 가능하면 워크스페이스 안으로 맞춰주는게 좋으니 경로를 변경하도록 한다.
+오른쪽의 Browse 버튼을 눌러 경로를 워크스페이스로 맞춰준다.
+
 ![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-30%20%EC%98%A4%EC%A0%84%2012.26.58.png)
 
 ***
-
-이때 기본 경로를 잘 살펴보면 이클립스에서 사용하는 워크스페이스 경로가 아닌걸 알 수 있다. 물론 워크스페이스가 아니어도 이클립스가 작동하는데 문제는 없지만, 디렉토리를 직접 찾아갈때 혼란이 있을 수 있으므로 가능하면 워크스페이스 안으로 맞춰주는게 좋으니 경로를 변경하도록 한다.
-오른쪽의 Browse 버튼을 눌러 경로를 워크스페이스로 맞춰준다.
 
 아래는 워크스페이스로 맞춰준 화면이다. 최종 경로를 /Users/sdflower/workspace/jras-study-workspace/ReminderAndStarter 로 했다. 
 
@@ -118,4 +118,3 @@ Finish 를 클릭하여 임포트를 완료한다.
 ![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-30%20%EC%98%A4%EC%A0%84%201.22.27.png)
 
 ***
-
