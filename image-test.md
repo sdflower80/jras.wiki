@@ -84,7 +84,19 @@ Url 을 붙여넣으면 그 아래 Host 와 Repository path, Protocal 이 자동
 ![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-30%20%EC%98%A4%EC%A0%84%2012.39.58.png)
 
 
+경로를 변경하였으면 Finish 를 눌러 준다. 진행중인 창이 뜨고 정상적으로 파일이 내려받아지면 아래 그림처럼 왼쪽 하단에 정보가 나타나게 된다.
+
+![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-30%20%EC%98%A4%EC%A0%84%2012.45.02.png)
 
 
+아직 끝난것이 아니다. 이제 Git 관련 설정이 마무리 되었고 이 데이터들을 이클립스 프로젝트로 만들어줘야 한다. 
+이클립스에서는 Import Projects 라는걸 통해서 레파지토리의 파일을 프로젝트로 만들 수 있다.
+아래 그림처럼 'Working Directory' 에서 마우스 우클릭을 하고 Import Projects 를 클릭한다.
 
+![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-30%20%EC%98%A4%EC%A0%84%201.09.37.png)
+
+
+다음 화면에서 'import as general project' 를 선택하고 다음을 클릭한다.
+
+![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-30%20%EC%98%A4%EC%A0%84%201.14.08.png)
 
