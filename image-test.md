@@ -24,6 +24,10 @@
 
 
 이클립스 Mars 버전은 Git 을 포함하고 있으므로 특별한 설정 없이 Git 을 사용할 수 있다.
-Window - 
+이크립스 상단의 메뉴에서 Window - Show View - Other 를 선택한다.
+
+![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-29%20%EC%98%A4%ED%9B%84%205.43.06.png)
+
+
 
 
