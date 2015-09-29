@@ -27,6 +27,8 @@
 
 ***
 
+### 2. 이클립스에서 Git 설정하고 데이터 Clone 하기
+
 이클립스 Mars 버전은 Git 을 포함하고 있으므로 특별한 설정 없이 Git 을 사용할 수 있다.
 이크립스 상단의 메뉴에서 Window - Show View - Other 를 선택한다.
 
@@ -98,6 +100,8 @@
 ![](https://github.com/khan0405/ReminderAndStarter/blob/master/sdflower80/jras-document/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202015-09-30%20%EC%98%A4%EC%A0%84%2012.45.02.png)
 
 ***
+
+### 3. Git 레파지토리로부터 이클립스 프로젝트 임포트 하기
 
 아직 끝난것이 아니다. 이제 Git 관련 설정이 마무리 되었고 이 데이터들을 이클립스 프로젝트로 만들어줘야 한다. 
 이클립스에서는 Import Projects 라는걸 통해서 레파지토리의 파일을 프로젝트로 만들 수 있다.
